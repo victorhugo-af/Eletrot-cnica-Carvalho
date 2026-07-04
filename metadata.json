@@ -1,0 +1,6 @@
+{
+  "name": "Eletrotécnica Carvalho",
+  "description": "Landing page de alta performance para a Eletrotécnica Carvalho em Araraquara, SP - Eletricista 24h e Engenharia Elétrica.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
